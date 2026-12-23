@@ -1,6 +1,6 @@
 # MiFam — Grow smarter, rooted in Sierra Leone
 
-A responsive Next.js, TypeScript and Tailwind CSS website concept for MiFam. Its visual system pairs a bold, blue-led editorial layout with MiFam's own green accents and branding. The landing page includes a locally focused app illustration, an interactive crop dashboard, a searchable marketplace preview, and a small farming-guidance demo.
+A responsive Next.js, TypeScript and Tailwind CSS website for MiFam. Its visual system pairs a bold, blue-led editorial layout with MiFam's own green accents and branding. The landing page includes a locally focused app illustration, an interactive crop dashboard, a searchable marketplace preview, and a small farming-guidance info.
 
 ## Run locally
 
