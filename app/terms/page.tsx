@@ -10,11 +10,11 @@ export default function TermsOfServicePage() {
   return (
     <LegalPolicy title="Terms of Service">
       <p>
-        These terms describe use of the MiFam website prototype. The site
-        currently provides informational content, sample crop cards, and a
-        local farming-guidance demo. It has no user accounts, live marketplace
-        listings, checkout, or payment service. By using the site, you agree to
-        use it lawfully and responsibly. If you do not agree, stop using it.
+        These terms describe use of the MiFam website. The site
+        currently provides informational content, sample crop cards display, and a
+        local farming-guidance detailing. It has no user accounts, live marketplace
+        listings, checkout, or payment service yet. By using the site, you agree to
+        use it lawfully and responsibly. If you do not agree, please stop using it.
       </p>
 
       <section>
@@ -36,7 +36,7 @@ export default function TermsOfServicePage() {
       </section>
 
       <section>
-        <h2>Farming information and AI demonstration</h2>
+        <h2>Farming information and AI diagnostics demonstration</h2>
         <p>
           The guidance feature is a small local demonstration that returns
           prepared example text. The website AI algorithm is not connected to
@@ -62,7 +62,7 @@ export default function TermsOfServicePage() {
           offer to sell, evidence of stock, price, quality, or seller identity.
         </p>
         <p>
-          If MiFam later enables a marketplace, separate terms must explain
+          If MiFam later enables a marketplace, separate terms must and will explain
           seller verification, listing accuracy, orders, payment flow, refunds,
           delivery, complaints, fraud handling, and each party&apos;s
           responsibilities before transactions are available. These terms do
@@ -94,8 +94,8 @@ export default function TermsOfServicePage() {
           MiFam may change, pause, or discontinue the website, and may limit
           access where reasonably necessary to protect the site, users, or
           service providers, or to address misuse. There is no account
-          suspension feature in the current website but might be applicable in due-time. This section does not
-          remove rights that applicable law gives you.
+          suspension feature in the current website but might be applicable in due-time when and if necessary. 
+          This section does not remove rights that applicable law gives you.
         </p>
       </section>
 

@@ -391,7 +391,7 @@ export default function Home() {
         return;
       }
 
-      setContactStatus("Your message was sent successfully.");
+      setContactStatus("Thank you for reaching out! We have received your message and will get back to you shortly.");
       setEmail("");
       setContactMessage("");
     } catch {
