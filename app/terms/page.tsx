@@ -36,10 +36,12 @@ export default function TermsOfServicePage() {
       </section>
 
       <section>
-        <h2>Farming information and AI demo</h2>
+        <h2>Farming information and AI demonstration</h2>
         <p>
           The guidance feature is a small local demonstration that returns
-          prepared example text. It is not connected to an AI model and is not
+          prepared example text. The website AI algorithm is not connected to
+           an AI model and therefor the site does not provide real-time AI responses like the Mobile App. 
+           The content is for
           professional agricultural, pesticide, safety, legal, or financial
           advice. Information may be incomplete, out of date, or unsuitable
           for your farm, crop, location, or conditions. Verify important
@@ -52,11 +54,11 @@ export default function TermsOfServicePage() {
       <section>
         <h2>Marketplace and transactions</h2>
         <p>
-          Crop images and descriptions on this prototype are illustrative
-          examples, not verified offers or active seller listings. The site
+          Crop images and descriptions on this website are illustrative
+          examples of how our website as a service provider does, not verified offers or active seller listings. The site
           does not currently let farmers create listings, let buyers place
           orders, facilitate buyer-seller messages, process payments, or
-          resolve marketplace disputes. Do not rely on sample content as an
+          resolve marketplace disputes on our website, these features are avilable on our Mobile App. Do not rely on sample content as an
           offer to sell, evidence of stock, price, quality, or seller identity.
         </p>
         <p>
@@ -79,7 +81,7 @@ export default function TermsOfServicePage() {
           names and images remain subject to their respective rights.
         </p>
         <p>
-          If you send a message, you keep rights in your own content and allow
+          If you send a message(s), you keep rights in your own content and allow
           MiFam to use it only as reasonably needed to receive, review, and
           respond to that enquiry, subject to the{" "}
           <a href="/privacy">Privacy Policy</a>.
@@ -89,10 +91,10 @@ export default function TermsOfServicePage() {
       <section>
         <h2>Availability and suspension</h2>
         <p>
-          MiFam may change, pause, or discontinue the prototype, and may limit
+          MiFam may change, pause, or discontinue the website, and may limit
           access where reasonably necessary to protect the site, users, or
           service providers, or to address misuse. There is no account
-          suspension feature in the current website. This section does not
+          suspension feature in the current website but might be applicable in due-time. This section does not
           remove rights that applicable law gives you.
         </p>
       </section>
@@ -100,13 +102,13 @@ export default function TermsOfServicePage() {
       <section>
         <h2>Liability and disputes</h2>
         <p>
-          The prototype is provided for general information and demonstration.
+          The website is provided for general information and demonstration.
           To the extent permitted by applicable law, MiFam is not responsible
           for indirect or consequential loss arising from use of the site or
           reliance on sample content. Nothing in these terms excludes or
           restricts liability or consumer rights that cannot lawfully be
           excluded or restricted, including any mandatory protections that
-          apply to you.
+          apply to you. 
         </p>
         <p>
           If you have a concern, contact MiFam through the{" "}
